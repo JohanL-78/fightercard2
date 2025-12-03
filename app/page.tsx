@@ -107,15 +107,15 @@ export default function Home() {
             stats: { x: 180, y: 390, fontSize: 18, labelFontSize: 13, rowSpacing: 28, columnWidth: 120 },
           },
         },
-        // Template 3 : UFC Style
+        // Template 3 : ATA Blue
         {
-          id: 'ufc',
-          name: 'UFC Style',
-          imageUrl: '/dark.png',
+          id: 'ata1',
+          name: 'Blue',
+          imageUrl: '/ata1.jpeg',
           category: 'mma',
-          color: '#10B981', // Vert émeraude
+          color: '#3B82F6', // Bleu
           positions: {
-            photo: { x: 45, y: 36, width: 280, height: 305 },
+            photo: { x: 45, y: 36, width: 280, height: 300 },
             username: { x: 180, y: 35, fontSize: 16 },
             rating: { x: 15, y: 75, fontSize: 32 },
             sport: { x: 33, y: 105, fontSize: 14 },
@@ -158,13 +158,13 @@ export default function Home() {
             stats: { x: 180, y: 390, fontSize: 18, labelFontSize: 13, rowSpacing: 28, columnWidth: 120 },
           },
         },
-        // Template 6 : Paint
+        // Template 6 : ATA Warrior
         {
-          id: 'paint',
-          name: 'Paint',
-          imageUrl: '/leonardo1.jpg',
+          id: 'ata2',
+          name: 'Warrior',
+          imageUrl: '/ata2.jpeg',
           category: 'other',
-          color: '#8B5CF6', // Violet
+          color: '#10B981', // Vert émeraude
           positions: {
             photo: { x: 45, y: 36, width: 280, height: 300 },
             username: { x: 180, y: 35, fontSize: 16 },
@@ -192,13 +192,47 @@ export default function Home() {
             stats: { x: 180, y: 390, fontSize: 18, labelFontSize: 13, rowSpacing: 28, columnWidth: 120 },
           },
         },
-        // Template 8 : Shaolin
+        // Template 8 : ATA Force
         {
-          id: 'shaolin',
-          name: 'Shaolin',
-          imageUrl: '/darktemple.png',
+          id: 'ata3',
+          name: 'Force',
+          imageUrl: '/ata3.jpeg',
           category: 'other',
-          color: '#DC2626', // Rouge foncé
+          color: '#F59E0B', // Orange
+          positions: {
+            photo: { x: 45, y: 36, width: 280, height: 300 },
+            username: { x: 180, y: 35, fontSize: 16 },
+            rating: { x: 15, y: 75, fontSize: 32 },
+            sport: { x: 33, y: 105, fontSize: 14 },
+            name: { x: 180, y: 350, fontSize: 28 },
+            flag: { x: 33, y: 135, width: 40, height: 30 },
+            stats: { x: 180, y: 390, fontSize: 18, labelFontSize: 13, rowSpacing: 28, columnWidth: 120 },
+          },
+        },
+        // Template 9 : ATA Power
+        {
+          id: 'ata4',
+          name: 'Power',
+          imageUrl: '/ata4.jpeg',
+          category: 'kickboxing',
+          color: '#8B5CF6', // Violet
+          positions: {
+            photo: { x: 45, y: 36, width: 280, height: 300 },
+            username: { x: 180, y: 35, fontSize: 16 },
+            rating: { x: 15, y: 75, fontSize: 32 },
+            sport: { x: 33, y: 105, fontSize: 14 },
+            name: { x: 180, y: 350, fontSize: 28 },
+            flag: { x: 33, y: 135, width: 40, height: 30 },
+            stats: { x: 180, y: 390, fontSize: 18, labelFontSize: 13, rowSpacing: 28, columnWidth: 120 },
+          },
+        },
+        // Template 10 : ATA Elite
+        {
+          id: 'ata5',
+          name: 'Elite',
+          imageUrl: '/ata5.jpeg',
+          category: 'mma',
+          color: '#EC4899', // Rose/Pink
           positions: {
             photo: { x: 45, y: 36, width: 280, height: 300 },
             username: { x: 180, y: 35, fontSize: 16 },
@@ -303,13 +337,13 @@ export default function Home() {
             stats: { x: 180, y: 390, fontSize: 18, labelFontSize: 13, rowSpacing: 28, columnWidth: 120 },
           },
         },
-        // Template 6 : Paint
+        // Template 6 : ATA Warrior
         {
-          id: 'paint',
-          name: 'Paint',
-          imageUrl: '/leonardo1.jpg',
+          id: 'ata2',
+          name: 'Warrior',
+          imageUrl: '/ata2.jpeg',
           category: 'other',
-          color: '#8B5CF6', // Violet
+          color: '#10B981', // Vert émeraude
           positions: {
             photo: { x: 45, y: 36, width: 280, height: 300 },
             username: { x: 180, y: 35, fontSize: 16 },
